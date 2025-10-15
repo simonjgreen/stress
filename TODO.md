@@ -1,0 +1,1 @@
+Build a brand new web app. This will be a web app to take the index at https://www.dartmouth.edu/eap/library/lifechangestresstest.pdf and https://www.stress.org/wp-content/uploads/2024/02/Holmes-Rahe-Stress-inventory.pdf and build it in to a web app. This will be a pure client side app on static pages. Build it using Astro. It will be hosted on cloudflare worker at stress.sjg.io.
